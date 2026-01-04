@@ -1,0 +1,153 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+body {
+    line-height: 1.6;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background: #222;
+}
+
+.logo {
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+    text-shadow: 0 0 10px pink, 0 0 20px pink;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+}
+
+.nav-menu li {
+    margin-left: 20px;
+}
+
+.nav-menu a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.nav-menu a:hover {
+    text-shadow: 0 0 10px pink, 0 0 20px pink;
+}
+
+.hero {
+    height: 100vh;
+    background: linear-gradient(to right, pink, white);
+    color: 222;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items:center;
+    text-align: center;
+}
+
+.btn {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: #222;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: pink;
+    color: #222;
+}
+
+.about {
+    height: 100vh;
+    padding: 60px 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items:center;
+    text-align: center;
+}
+
+.card {
+    margin: 20px auto;
+    padding: 20px;
+    width: 250px;
+    border: 1px solid pink;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.contact {
+    height: 100vh;
+    padding: 60px 30px;
+    background: pink;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items:center;
+    text-align: center;
+}
+
+form {
+    max-width: 400px;
+    margin: auto;
+}
+
+input, textarea {
+    width: 100%;
+    margin: 10px 0;
+    padding: 10px;
+}
+
+input:hover, textarea:hover {
+    border: 2px solid palevioletred;
+}
+
+button {
+    padding: 10px;
+    width: 75%;
+    background: palevioletred;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: plum;
+}
+
+.foot {
+    text-align: center;
+    padding: 15px;
+    background: #222;
+    color: white;
+    text-shadow: 0 0 10px pink, 0 0 20px pink;
+}
+
+@media (max-width: 780px) {
+   .nav-menu {
+    flex-direction: column;
+    text-align: center
+   } 
+
+   .nav-menu li {
+    margin: 10px 0;
+   }
+}
